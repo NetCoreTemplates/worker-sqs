@@ -1,16 +1,13 @@
 # worker-sqs
 
-.NET 6.0 [Amazon Simple Queue Service (SQS)](https://docs.servicestack.net/amazon-sqs-mq) Worker Service
+.NET 10.0 [Amazon Simple Queue Service (SQS)](https://docs.servicestack.net/amazon-sqs-mq) Worker Service
 
-> Browse [source code](https://github.com/NetCoreTemplates/worker-sqs) and install with [dotnet-new](https://docs.servicestack.net/dotnet-new):
+> Browse [source code](https://github.com/NetCoreTemplates/worker-sqs):
 
-    $ dotnet tool install -g x
+```bash
+npx create-net worker-sqs ProjectName
+```
 
-    $ x new worker-sqs ProjectName
+## Jumpstart with Copilot
 
-Alternatively write new project files directly into an empty repository, using the Directory Name as the ProjectName:
-
-    $ git clone https://github.com/<User>/<ProjectName>.git
-    $ cd <ProjectName>
-    $ x new worker-sqs
-
+Instantly [scaffold a new App with this template](https://github.com/new?template_name=worker-sqs&template_owner=NetCoreTemplates) using GitHub Copilot, just describe the features you want and watch Copilot build it!
